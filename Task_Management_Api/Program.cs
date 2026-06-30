@@ -37,6 +37,7 @@ namespace Task_Management_Api
             {
                 app.UseSwagger();
                 app.UseSwaggerUI();
+                app.UseSwagger();
             }
 
             app.UseCors("AllowFrontend");
